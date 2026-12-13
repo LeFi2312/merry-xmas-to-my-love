@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+
+ body{
+    display: flex;
+  background-image: url(images.jpg);
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    min-height: 1vh;
+    width: 150vh;
+    margin-left: 11rem;
+ }
+
+ .start{
+   font-size: 2.5rem;
+   margin-bottom: 20px;
+   padding: 30px;
+   text-align: center;
+ }
+
+ .container{
+    margin-top: 2rem;
+    background-color: aliceblue;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 600px;
+    max-height: 600px;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: auto
+ }
+
+ #MUSIC{
+   font-family: 'Times New Roman', Times, serif;
+   background-color: rgb(255, 42, 0);
+   border-radius: 100%;
+   position: relative;
+   margin-top: 10px;
+   margin-left: 1rem;
+   margin-right: auto;
+   height: 100px;
+   width: 100px;
+   max-width: 500px;
+   max-height: 500px;
+ }
