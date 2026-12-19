@@ -1,17 +1,5 @@
-const btn = document.getElementById("MUSIC");
 
-btn.addEventListener("click", async () => {
-  //btn.disabled = true;
-  try {
-    await playMusic();
-  } finally {
-    btn.disabled = false;
-  }
-});
-
-
-
-async function playMusic(){
+ function playMusic(){
      var sound = new Audio("Together Above.mp3");
      var HOT = new Audio("Hot.mp3");
      var PYHOMS = new Audio("Put Your Head On My Shoulder.mp3");
@@ -24,10 +12,12 @@ async function playMusic(){
 
    HOT.addEventListener("ended", () => {
    PYHOMS.play();
-});
+  });
+ HOT.addEventListener("ended", () => {
+   PYHOMS.play();
+  });
 
- await new Promise((resolve) => setTimeout(resolve, 2000));
-}
+};
 
 
 
